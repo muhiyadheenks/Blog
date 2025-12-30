@@ -1,0 +1,21 @@
+.style{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    background-color: rgb(116, 113, 117);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+     
+
+}
+button{
+   background-color: rgb(50, 50, 161);
+    color: white; 
+}
+button:hover{
+    cursor: pointer;
+    background-color: blue;
+    color: azure;
+}
